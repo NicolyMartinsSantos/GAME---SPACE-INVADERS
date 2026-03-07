@@ -1,0 +1,81 @@
+body{
+    margin:0;
+    overflow:hidden;
+}
+
+#gameArea{
+    width:100vw;
+    height:100vh;
+
+    position:relative;
+
+    background-image:url("img/background.png");
+    background-size:cover;
+    background-position:center;
+}
+
+/* NAVE */
+
+#ship{
+
+    width:60px;
+    height:60px;
+
+    background-image:url("img/nave.png");
+    background-size:contain;
+    background-repeat:no-repeat;
+
+    position:absolute;
+    bottom:20px;
+    left:270px;
+}
+
+/* MISSIL */
+
+#missile{
+
+    width:20px;
+    height:40px;
+
+    background-image:url("img/missile.png");
+    background-size:contain;
+    background-repeat:no-repeat;
+
+    position:absolute;
+
+    bottom:60px;
+    left:290px;
+
+    display:none;
+}
+
+/* ALIEN */
+
+.alien{
+    width:60px;
+    position:absolute;
+}
+
+#score{
+
+    position:absolute;
+    top:20px;
+    left:20px;
+
+    color:white;
+    font-size:22px;
+    font-family:Arial;
+
+}
+
+#timer{
+
+    position:absolute;
+    top:20px;
+    right:20px;
+
+    color:white;
+    font-size:22px;
+    font-family:Arial;
+
+}
